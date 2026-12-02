@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Toolshop API Full Test Suite" verbose="1">
+    <test name="All Endpoints Positive and Negative Tests">
+        <classes>
+            <class name="com.practicesoftwaretesting.tests.BrandTests"/>
+            <class name="com.practicesoftwaretesting.tests.CartTests"/>
+            <class name="com.practicesoftwaretesting.tests.CategoryTests"/>
+            <class name="com.practicesoftwaretesting.tests.ContactTests"/>
+            <class name="com.practicesoftwaretesting.tests.FavoriteTests"/>
+            <class name="com.practicesoftwaretesting.tests.ImageTests"/>
+            <class name="com.practicesoftwaretesting.tests.InvoiceTests"/>
+            <class name="com.practicesoftwaretesting.tests.PaymentTests"/>
+            <class name="com.practicesoftwaretesting.tests.PostcodeTests"/>
+            <class name="com.practicesoftwaretesting.tests.ProductTests"/>
+            <class name="com.practicesoftwaretesting.tests.ProductSpecTests"/>
+            <class name="com.practicesoftwaretesting.tests.ReportTests"/>
+            <class name="com.practicesoftwaretesting.tests.StreamTests"/>
+            <class name="com.practicesoftwaretesting.tests.TotpTests"/>
+            <class name="com.practicesoftwaretesting.tests.UserTests"/>
+        </classes>
+    </test>
+</suite>
